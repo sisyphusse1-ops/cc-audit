@@ -1,0 +1,101 @@
+name: 'cc-audit'
+description: 'Lint CLAUDE.md / AGENTS.md against the 12-rule baseline for AI coding agents.'
+author: 'sisyphusse1-ops'
+branding:
+  icon: 'check-circle'
+  color: 'blue'
+
+inputs:
+  path:
+    description: 'Path to CLAUDE.md or AGENTS.md (default: auto-detect in repo root)'
+    required: false
+    default: ''
+  fail-on-warning:
+    description: 'Exit with error on any warning (default: false; only fails on critical issues like leaked secrets)'
+    required: false
+    default: 'false'
+  json-output:
+    description: 'Path to write JSON report (optional)'
+    required: false
+    default: ''
+
+outputs:
+  score:
+    description: '12-rule compliance score (0-100, percent)'
+    value: ${{ steps.audit.outputs.score }}
+  rules-hit:
+    description: 'Number of baseline rules the file covers (0-12)'
+    value: ${{ steps.audit.outputs.rules-hit }}
+  leaked-secrets:
+    description: 'Number of leaked-secret patterns detected'
+    value: ${{ steps.audit.outputs.leaked-secrets }}
+  status:
+    description: 'pass | warn | fail'
+    value: ${{ steps.audit.outputs.status }}
+
+runs:
+  using: 'composite'
+  steps:
+    - name: Run cc-audit
+      id: audit
+      shell: bash
+      run: |
+        set -eo pipefail
+        TARGET="${{ inputs.path }}"
+        if [ -z "$TARGET" ]; then
+          if   [ -f CLAUDE.md ]; then TARGET=CLAUDE.md
+          elif [ -f AGENTS.md ]; then TARGET=AGENTS.md
+          else
+            echo "::error::No CLAUDE.md or AGENTS.md found in repo root. Set 'path:' input."
+            exit 2
+          fi
+        fi
+
+        echo "::group::cc-audit scanning $TARGET"
+        python3 "${GITHUB_ACTION_PATH}/cc_audit.py" "$TARGET" --json > /tmp/cc-audit.json || true
+        cat /tmp/cc-audit.json
+        echo "::endgroup::"
+
+        read SCORE RULES_HIT LEAKED STATUS <<< "$(python3 <<'PY'
+        import json
+        d = json.load(open('/tmp/cc-audit.json'))
+        r = d[0] if isinstance(d, list) else d
+        score = r.get('score', 0)
+        rules_hit = len(r.get('rules_hit', []))
+        leaked = len(r.get('anti_patterns', []))
+        status = r.get('status', 'unknown')
+        print(score, rules_hit, leaked, status)
+        PY
+        )"
+
+        echo "score=$SCORE" >> "$GITHUB_OUTPUT"
+        echo "rules-hit=$RULES_HIT" >> "$GITHUB_OUTPUT"
+        echo "leaked-secrets=$LEAKED" >> "$GITHUB_OUTPUT"
+        echo "status=$STATUS" >> "$GITHUB_OUTPUT"
+
+        {
+          echo "## cc-audit report"
+          echo
+          echo "| Metric | Value |"
+          echo "|---|---|"
+          echo "| File | \`$TARGET\` |"
+          echo "| Rules covered | **$RULES_HIT / 12** |"
+          echo "| Compliance score | $SCORE % |"
+          echo "| Leaked secrets | $LEAKED |"
+          echo "| Status | $STATUS |"
+          echo
+          echo "[Ruleset](https://github.com/sisyphusse1-ops/claude-code-pro-pack) · [cc-audit repo](https://github.com/sisyphusse1-ops/cc-audit)"
+        } >> "$GITHUB_STEP_SUMMARY"
+
+        if [ -n "${{ inputs.json-output }}" ]; then
+          cp /tmp/cc-audit.json "${{ inputs.json-output }}"
+        fi
+
+        if [ "$LEAKED" -gt 0 ]; then
+          echo "::error::cc-audit detected $LEAKED leaked-secret pattern(s) in $TARGET"
+          exit 2
+        fi
+        if [ "${{ inputs.fail-on-warning }}" = "true" ] && [ "$STATUS" != "pass" ]; then
+          echo "::error::cc-audit status=$STATUS (fail-on-warning enabled)"
+          exit 1
+        fi

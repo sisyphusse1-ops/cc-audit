@@ -1,0 +1,17 @@
+name: cc-audit self-check
+on:
+  push:
+    paths: [ 'CLAUDE.md', 'AGENTS.md', 'cc_audit.py', 'action.yml' ]
+  pull_request:
+    paths: [ 'CLAUDE.md', 'AGENTS.md', 'cc_audit.py', 'action.yml' ]
+  workflow_dispatch:
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run cc-audit on self
+        uses: ./
+        with:
+          path: README.md
