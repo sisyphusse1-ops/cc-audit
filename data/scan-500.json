@@ -1,0 +1,3049 @@
+{
+  "summary": {
+    "n": 492,
+    "size_stats": {
+      "min": 11,
+      "median": 3984,
+      "mean": 7452,
+      "max": 167236,
+      "p90": 16760,
+      "p10": 891
+    },
+    "compliance": {
+      "min": 0,
+      "median": 3,
+      "mean": 3.54,
+      "max": 10,
+      "perfect_12": 0,
+      "zero": 41,
+      "top_quartile": 11
+    },
+    "rule_miss_counts": {
+      "read-adjacent": 446,
+      "no-invention": 383,
+      "partial-success": 414,
+      "token-budget": 350,
+      "match-style": 222,
+      "one-task": 361,
+      "surface-conflicts": 252,
+      "run-tests": 66,
+      "no-scope-creep": 482,
+      "summarize-calls": 464,
+      "stop-ask": 272,
+      "visible-fail": 448
+    },
+    "rule_hit_counts": {
+      "read-adjacent": 46,
+      "no-invention": 109,
+      "partial-success": 78,
+      "token-budget": 142,
+      "match-style": 270,
+      "one-task": 131,
+      "surface-conflicts": 240,
+      "run-tests": 426,
+      "no-scope-creep": 10,
+      "summarize-calls": 28,
+      "stop-ask": 220,
+      "visible-fail": 44
+    },
+    "languages": [],
+    "secret_findings": [
+      {
+        "repo": "JamesPrial/go-reddit-storage",
+        "path": "CLAUDE.md",
+        "hits": {
+          "postgres_url": [
+            "postgres://user:pass@localhost/reddit_te"
+          ]
+        }
+      },
+      {
+        "repo": "BartlomiejSadza/TTSAW",
+        "path": "CLAUDE.md",
+        "hits": {
+          "postgres_url": [
+            "postgresql://user:password@localhost:543"
+          ]
+        }
+      },
+      {
+        "repo": "martinsantos/um25",
+        "path": "CLAUDE.md",
+        "hits": {
+          "postgres_url": [
+            "postgresql://directus:password@localhost"
+          ]
+        }
+      },
+      {
+        "repo": "cadieuxj/Developpment_App",
+        "path": "CLAUDE.md",
+        "hits": {
+          "postgres_url": [
+            "postgresql://USER:PASSWORD@HOST/DATABASE",
+            "postgresql://USER:PASSWORD@HOST/DATABASE"
+          ],
+          "private_key": [
+            "-----BEGIN RSA PRIVATE KEY-----"
+          ]
+        }
+      }
+    ],
+    "leaked_rate": "4/492"
+  },
+  "per_file": [
+    {
+      "repo": "lerna/lerna",
+      "path": "CLAUDE.md",
+      "size": 6655,
+      "passed": 6
+    },
+    {
+      "repo": "gnachman/iTerm2",
+      "path": "CLAUDE.md",
+      "size": 3528,
+      "passed": 4
+    },
+    {
+      "repo": "Shlomob/ocmonitor-share",
+      "path": "claude.md",
+      "size": 8280,
+      "passed": 5
+    },
+    {
+      "repo": "javascript-obfuscator/javascript-obfuscator",
+      "path": "CLAUDE.md",
+      "size": 44232,
+      "passed": 8
+    },
+    {
+      "repo": "Hisn00w/LangChain-Chinese",
+      "path": "Claude.md",
+      "size": 145,
+      "passed": 0
+    },
+    {
+      "repo": "hyunolike/insurance-claims-platform",
+      "path": "CLAUDE.MD",
+      "size": 8055,
+      "passed": 4
+    },
+    {
+      "repo": "studyzy/imewlconverter",
+      "path": "CLAUDE.md",
+      "size": 12,
+      "passed": 0
+    },
+    {
+      "repo": "Codestonee/PolyBawt",
+      "path": "claude.md",
+      "size": 4831,
+      "passed": 5
+    },
+    {
+      "repo": "NikolayS/postgres_dba",
+      "path": "CLAUDE.md",
+      "size": 857,
+      "passed": 2
+    },
+    {
+      "repo": "sherckuith/Motuswave",
+      "path": "Claude.md",
+      "size": 4279,
+      "passed": 2
+    },
+    {
+      "repo": "UjjwalCodes01/fabricvton",
+      "path": "claude.md",
+      "size": 3693,
+      "passed": 4
+    },
+    {
+      "repo": "suftnetrepo/ishopy-pos-sr",
+      "path": "Claude.md",
+      "size": 126577,
+      "passed": 8
+    },
+    {
+      "repo": "Tricked-dev/kanidm-oauth2-manager",
+      "path": "CLAUDE.md",
+      "size": 7930,
+      "passed": 3
+    },
+    {
+      "repo": "Lesmol/statement-analysis_react",
+      "path": "CLAUDE.MD",
+      "size": 18030,
+      "passed": 6
+    },
+    {
+      "repo": "coreydaley/attractor",
+      "path": "CLAUDE.md",
+      "size": 5684,
+      "passed": 4
+    },
+    {
+      "repo": "mbadawy1/AYMB_WhatsApp",
+      "path": "claude.md",
+      "size": 20145,
+      "passed": 9
+    },
+    {
+      "repo": "Marcus-Boni/OptTime",
+      "path": "CLAUDE.md",
+      "size": 50300,
+      "passed": 6
+    },
+    {
+      "repo": "fahadyaqub/agents-workbench",
+      "path": "CLAUDE.md",
+      "size": 1038,
+      "passed": 3
+    },
+    {
+      "repo": "ACHolding/claude-anthropic-jailbreak-12.23.25-",
+      "path": "claude.md",
+      "size": 1484,
+      "passed": 2
+    },
+    {
+      "repo": "nilBora/Screeny",
+      "path": "CLAUDE.md",
+      "size": 4679,
+      "passed": 2
+    },
+    {
+      "repo": "ajgadev/crypto-bot",
+      "path": "CLAUDE.md",
+      "size": 4565,
+      "passed": 3
+    },
+    {
+      "repo": "tomgun/saktris-game",
+      "path": "CLAUDE.md",
+      "size": 4861,
+      "passed": 5
+    },
+    {
+      "repo": "hugo8791/SlotMachine",
+      "path": "CLAUDE.md",
+      "size": 1991,
+      "passed": 3
+    },
+    {
+      "repo": "les-champs/cbb-ballots",
+      "path": "CLAUDE.md",
+      "size": 17678,
+      "passed": 4
+    },
+    {
+      "repo": "beeean17/SudokuForge",
+      "path": "CLAUDE.md",
+      "size": 1052,
+      "passed": 3
+    },
+    {
+      "repo": "Allied-Bits-Ltd/ncalc",
+      "path": "CLAUDE.md",
+      "size": 6447,
+      "passed": 5
+    },
+    {
+      "repo": "michaelklos/feverish",
+      "path": "claude.md",
+      "size": 6621,
+      "passed": 3
+    },
+    {
+      "repo": "StirlingMarketingGroup/cool-mysql",
+      "path": "CLAUDE.md",
+      "size": 7354,
+      "passed": 4
+    },
+    {
+      "repo": "Xcdify/xarchgen",
+      "path": "CLAUDE.md",
+      "size": 12241,
+      "passed": 7
+    },
+    {
+      "repo": "kogriv/bquant",
+      "path": "CLAUDE.md",
+      "size": 6178,
+      "passed": 4
+    },
+    {
+      "repo": "sawa-zen/xrift-world-google-3d-tiles",
+      "path": "CLAUDE.md",
+      "size": 1851,
+      "passed": 0
+    },
+    {
+      "repo": "mid417/xrift-world-shooting-game",
+      "path": "CLAUDE.md",
+      "size": 10289,
+      "passed": 2
+    },
+    {
+      "repo": "florianbeisel/codex-swarm",
+      "path": "CLAUDE.md",
+      "size": 171,
+      "passed": 0
+    },
+    {
+      "repo": "kaileh57/SandEngine",
+      "path": "CLAUDE.md",
+      "size": 6320,
+      "passed": 6
+    },
+    {
+      "repo": "qqzhangyanhua/learn-opencode-agent",
+      "path": "CLAUDE.md",
+      "size": 26669,
+      "passed": 5
+    },
+    {
+      "repo": "front-depiction/Effect-DataTable",
+      "path": ".claude/CLAUDE.md",
+      "size": 6559,
+      "passed": 6
+    },
+    {
+      "repo": "dmitrysdevfs/low-analysis",
+      "path": "frontend/CLAUDE.md",
+      "size": 11,
+      "passed": 0
+    },
+    {
+      "repo": "thanks-io/thanks.io-api-docs",
+      "path": "CLAUDE.md",
+      "size": 1838,
+      "passed": 5
+    },
+    {
+      "repo": "Reminus-Inc/reminus",
+      "path": "CLAUDE.md",
+      "size": 1878,
+      "passed": 0
+    },
+    {
+      "repo": "matmcw/me",
+      "path": "CLAUDE.md",
+      "size": 7005,
+      "passed": 4
+    },
+    {
+      "repo": "Crosery/ppt-anything",
+      "path": "CLAUDE.md",
+      "size": 152,
+      "passed": 0
+    },
+    {
+      "repo": "cham-space/Aiit",
+      "path": "CLAUDE.md",
+      "size": 7728,
+      "passed": 9
+    },
+    {
+      "repo": "John0x/operation-loki",
+      "path": "CLAUDE.md",
+      "size": 1587,
+      "passed": 3
+    },
+    {
+      "repo": "fjpedrosa/neptunik",
+      "path": "CLAUDE.md",
+      "size": 23281,
+      "passed": 6
+    },
+    {
+      "repo": "justinchiu/fast-reduction",
+      "path": "CLAUDE.md",
+      "size": 8719,
+      "passed": 5
+    },
+    {
+      "repo": "xrsl/job",
+      "path": "CLAUDE.md",
+      "size": 159,
+      "passed": 1
+    },
+    {
+      "repo": "Wifsimster/the-box",
+      "path": "CLAUDE.md",
+      "size": 12070,
+      "passed": 4
+    },
+    {
+      "repo": "lixxz/claude-workflow",
+      "path": "CLAUDE.md",
+      "size": 19456,
+      "passed": 6
+    },
+    {
+      "repo": "Alive24/CKBoost",
+      "path": "CLAUDE.md",
+      "size": 33023,
+      "passed": 8
+    },
+    {
+      "repo": "dzivkovi/MCP-Server-Browser-Auth",
+      "path": "CLAUDE.md",
+      "size": 10559,
+      "passed": 7
+    },
+    {
+      "repo": "R221/tax-recovery",
+      "path": "CLAUDE.md",
+      "size": 5990,
+      "passed": 7
+    },
+    {
+      "repo": "tom-berthoud/mydiary-PCO",
+      "path": "CLAUDE.md",
+      "size": 2434,
+      "passed": 2
+    },
+    {
+      "repo": "stargriv/tts-train",
+      "path": "CLAUDE.md",
+      "size": 3749,
+      "passed": 5
+    },
+    {
+      "repo": "ilyanosovsky/fastmcp-quickstart-20251009-8iit",
+      "path": "CLAUDE.md",
+      "size": 5875,
+      "passed": 4
+    },
+    {
+      "repo": "alexbruf/timing-api",
+      "path": "CLAUDE.md",
+      "size": 880,
+      "passed": 3
+    },
+    {
+      "repo": "mattoxb/cu-irish-session",
+      "path": "CLAUDE.md",
+      "size": 3512,
+      "passed": 2
+    },
+    {
+      "repo": "yeolsss/Meetly",
+      "path": "CLAUDE.md",
+      "size": 1733,
+      "passed": 0
+    },
+    {
+      "repo": "delorenj/pjangler",
+      "path": "CLAUDE.md",
+      "size": 1555,
+      "passed": 2
+    },
+    {
+      "repo": "reciprocalreviews/reciprocalapp",
+      "path": "CLAUDE.md",
+      "size": 3619,
+      "passed": 3
+    },
+    {
+      "repo": "ppf/resymf-cms",
+      "path": "CLAUDE.md",
+      "size": 2130,
+      "passed": 2
+    },
+    {
+      "repo": "sarvex/cpp-leetcode",
+      "path": "CLAUDE.md",
+      "size": 729,
+      "passed": 3
+    },
+    {
+      "repo": "yuni-shinogami/EngineerMeetupAnnouncementGas",
+      "path": "CLAUDE.md",
+      "size": 3791,
+      "passed": 3
+    },
+    {
+      "repo": "larspage/RestaurantDeveloper",
+      "path": "CLAUDE.md",
+      "size": 1619,
+      "passed": 2
+    },
+    {
+      "repo": "doublegate/SPECTRE",
+      "path": "CLAUDE.md",
+      "size": 19265,
+      "passed": 5
+    },
+    {
+      "repo": "Billkst/grounded-resume",
+      "path": "CLAUDE.md",
+      "size": 6370,
+      "passed": 8
+    },
+    {
+      "repo": "mitchelldschafer/Moms_Accounting",
+      "path": "claude.md",
+      "size": 3519,
+      "passed": 4
+    },
+    {
+      "repo": "cfoltran/Ailan",
+      "path": "claude.md",
+      "size": 960,
+      "passed": 4
+    },
+    {
+      "repo": "hed-standard/hed-python",
+      "path": "CLAUDE.md",
+      "size": 4300,
+      "passed": 5
+    },
+    {
+      "repo": "mahm/dspy-demo",
+      "path": "CLAUDE.md",
+      "size": 4789,
+      "passed": 3
+    },
+    {
+      "repo": "pdudotdev/aiNOC",
+      "path": "CLAUDE.md",
+      "size": 19954,
+      "passed": 7
+    },
+    {
+      "repo": "0xeb/useful-scripts",
+      "path": "CLAUDE.md",
+      "size": 4951,
+      "passed": 3
+    },
+    {
+      "repo": "xjmzx/pulse.xjmzx",
+      "path": "CLAUDE.md",
+      "size": 32901,
+      "passed": 6
+    },
+    {
+      "repo": "lasko44/geosource",
+      "path": "CLAUDE.md",
+      "size": 16760,
+      "passed": 7
+    },
+    {
+      "repo": "jigargosar/song-engine",
+      "path": "CLAUDE.md",
+      "size": 4469,
+      "passed": 5
+    },
+    {
+      "repo": "ebergstedt/action-idle",
+      "path": "CLAUDE.md",
+      "size": 25988,
+      "passed": 5
+    },
+    {
+      "repo": "horie-tt/ProductionManagementSystem",
+      "path": "CLAUDE.md",
+      "size": 3447,
+      "passed": 2
+    },
+    {
+      "repo": "Unishadoweuh/portfolio",
+      "path": "CLAUDE.md",
+      "size": 2247,
+      "passed": 5
+    },
+    {
+      "repo": "Giang130604/LLM-Learning",
+      "path": "CLAUDE.md",
+      "size": 5474,
+      "passed": 4
+    },
+    {
+      "repo": "Questuart/Bid-Euchre",
+      "path": "CLAUDE.md",
+      "size": 14312,
+      "passed": 8
+    },
+    {
+      "repo": "GarrickGarcia/SlideShow-Agent",
+      "path": "CLAUDE.md",
+      "size": 3274,
+      "passed": 2
+    },
+    {
+      "repo": "ikebude/FX-Trading-Journal",
+      "path": "CLAUDE.md",
+      "size": 12100,
+      "passed": 5
+    },
+    {
+      "repo": "EpamerNikolas/uigen",
+      "path": "CLAUDE.md",
+      "size": 3251,
+      "passed": 3
+    },
+    {
+      "repo": "juanclaudiopardo/my-setup",
+      "path": "CLAUDE.md",
+      "size": 986,
+      "passed": 1
+    },
+    {
+      "repo": "LZong-tw/just-text",
+      "path": "CLAUDE.md",
+      "size": 2458,
+      "passed": 4
+    },
+    {
+      "repo": "kondurupriyanka/redesign_saaspayflowai",
+      "path": "saaspayflow/claude.md",
+      "size": 416,
+      "passed": 2
+    },
+    {
+      "repo": "mwakidenis/Easy-Code-Lab",
+      "path": "CLAUDE.md",
+      "size": 12,
+      "passed": 0
+    },
+    {
+      "repo": "twcclegg/libphonenumber-csharp",
+      "path": "CLAUDE.md",
+      "size": 6724,
+      "passed": 3
+    },
+    {
+      "repo": "ejirocodes/vite-plugin-asset-manager",
+      "path": "CLAUDE.md",
+      "size": 22077,
+      "passed": 6
+    },
+    {
+      "repo": "cevheri/flutter-bloc-advanced",
+      "path": "CLAUDE.md",
+      "size": 3814,
+      "passed": 4
+    },
+    {
+      "repo": "edvin/orca",
+      "path": "CLAUDE.md",
+      "size": 5750,
+      "passed": 8
+    },
+    {
+      "repo": "Tooom123/Voodoo_Anthropic_Hackathon",
+      "path": "CLAUDE.md",
+      "size": 2535,
+      "passed": 5
+    },
+    {
+      "repo": "TTORANG/Web",
+      "path": "CLAUDE.md",
+      "size": 7747,
+      "passed": 4
+    },
+    {
+      "repo": "constROD/template-hono-prisma-kysely",
+      "path": "CLAUDE.md",
+      "size": 3185,
+      "passed": 4
+    },
+    {
+      "repo": "marchese29/HideAndSeek",
+      "path": "CLAUDE.md",
+      "size": 14350,
+      "passed": 6
+    },
+    {
+      "repo": "mikhail-vlasenko/so-101-rl",
+      "path": "CLAUDE.md",
+      "size": 3713,
+      "passed": 3
+    },
+    {
+      "repo": "syedibrahimt/realtime-agents",
+      "path": "CLAUDE.md",
+      "size": 2824,
+      "passed": 1
+    },
+    {
+      "repo": "hmaurus/masterclaude",
+      "path": "CLAUDE.md",
+      "size": 1018,
+      "passed": 1
+    },
+    {
+      "repo": "berrydev-ai/super-mcp-server",
+      "path": "CLAUDE.md",
+      "size": 5405,
+      "passed": 5
+    },
+    {
+      "repo": "transaurus/staging-lerna-lerna",
+      "path": "CLAUDE.md",
+      "size": 6655,
+      "passed": 6
+    },
+    {
+      "repo": "suftnetrepo/fluent-styles-next",
+      "path": "CLAUDE.md",
+      "size": 126577,
+      "passed": 8
+    },
+    {
+      "repo": "tomgun/saktris-game",
+      "path": ".agentic/agents/claude/CLAUDE.md",
+      "size": 4861,
+      "passed": 5
+    },
+    {
+      "repo": "mid417/xrift-world-moon-surface",
+      "path": "CLAUDE.md",
+      "size": 1851,
+      "passed": 0
+    },
+    {
+      "repo": "andreigusan/docs",
+      "path": "CLAUDE.md",
+      "size": 1838,
+      "passed": 5
+    },
+    {
+      "repo": "mlft9/projet-edouard-bigdata",
+      "path": "CLAUDE.md",
+      "size": 2247,
+      "passed": 5
+    },
+    {
+      "repo": "mlft9/projet-special-week",
+      "path": "CLAUDE.md",
+      "size": 2247,
+      "passed": 5
+    },
+    {
+      "repo": "mlft9/tp-bdd",
+      "path": "CLAUDE.md",
+      "size": 2247,
+      "passed": 5
+    },
+    {
+      "repo": "Ridwan-ABHD/tp-bigdata",
+      "path": "CLAUDE.md",
+      "size": 2247,
+      "passed": 5
+    },
+    {
+      "repo": "nuonco/nuon",
+      "path": "CLAUDE.md",
+      "size": 12,
+      "passed": 0
+    },
+    {
+      "repo": "edouardfoussier/voodoo-anthropic-hack-winner",
+      "path": "CLAUDE.md",
+      "size": 2535,
+      "passed": 5
+    },
+    {
+      "repo": "cypress-io/cypress",
+      "path": "packages/ts/CLAUDE.md",
+      "size": 17,
+      "passed": 0
+    },
+    {
+      "repo": "ray-project/ray",
+      "path": "python/ray/data/.claude/CLAUDE.md",
+      "size": 334,
+      "passed": 2
+    },
+    {
+      "repo": "dbt-labs/docs.getdbt.com",
+      "path": "website/docs/docs/dbt-ai/integrate-mcp-claude.md",
+      "size": 6375,
+      "passed": 4
+    },
+    {
+      "repo": "ArthurClune/claude-md-examples",
+      "path": "hugo-CLAUDE.md",
+      "size": 990,
+      "passed": 2
+    },
+    {
+      "repo": "surrealdb/surrealdb",
+      "path": "surrealism/runtime/CLAUDE.md",
+      "size": 4224,
+      "passed": 2
+    },
+    {
+      "repo": "Rx782-Fss/claude-howto-zh",
+      "path": "02-memory/project-CLAUDE.md",
+      "size": 1493,
+      "passed": 2
+    },
+    {
+      "repo": "Seve1995/ai-portfolio-experiment",
+      "path": "v1/logs/prompts/2026-03-16/claude.md",
+      "size": 4399,
+      "passed": 4
+    },
+    {
+      "repo": "txjmb/jsonata-core",
+      "path": "CLAUDE.MD",
+      "size": 10999,
+      "passed": 7
+    },
+    {
+      "repo": "dp-web4/ai-dna-discovery",
+      "path": "sensor-consciousness/SENSOR_CLAUDE.md",
+      "size": 3058,
+      "passed": 3
+    },
+    {
+      "repo": "aj-goldie/secondbrain-os",
+      "path": "CLAUDE.md.example",
+      "size": 1234,
+      "passed": 2
+    },
+    {
+      "repo": "mintlify-atlas/docs-atlas-1670d6b9",
+      "path": "commands/claude.mdx",
+      "size": 4869,
+      "passed": 0
+    },
+    {
+      "repo": "t43itha/churchcoin-new",
+      "path": ".cursor/rules/claude.mdc",
+      "size": 2838,
+      "passed": 5
+    },
+    {
+      "repo": "choco14t/dotfiles",
+      "path": "dot_claude/CLAUDE.md.tmpl",
+      "size": 1492,
+      "passed": 0
+    },
+    {
+      "repo": "SultanMuqimi/Forge",
+      "path": "stacks/aspnet-react/frontend-CLAUDE.md",
+      "size": 6252,
+      "passed": 4
+    },
+    {
+      "repo": "hon-gyu/oyster",
+      "path": "CLAUDE.md.template",
+      "size": 610,
+      "passed": 2
+    },
+    {
+      "repo": "JDHayesBC/Awareness",
+      "path": "docs/INSTALL_CLAUDE.md",
+      "size": 6823,
+      "passed": 6
+    },
+    {
+      "repo": "surenraju/rasen-orchestrator",
+      "path": "docs/architecture-auto-claude.md",
+      "size": 15285,
+      "passed": 4
+    },
+    {
+      "repo": "GiorgioBurbanelli89/Calcpad-Symbolic",
+      "path": "Setup/AI/Work/CALCPAD_LANGUAGE_REFERENCE_FOR_CLAUDE.md",
+      "size": 33787,
+      "passed": 4
+    },
+    {
+      "repo": "kuatroka/prompt_school",
+      "path": "park_voting_pocketbase_svelte/data/plan_claude.md",
+      "size": 3078,
+      "passed": 2
+    },
+    {
+      "repo": "dataagile-ema/ai_material",
+      "path": "demos/claude.md",
+      "size": 1317,
+      "passed": 1
+    },
+    {
+      "repo": "NVIDIA/trt-samples-for-hackathon-cn",
+      "path": "cookbook/CLAUDE.md",
+      "size": 5173,
+      "passed": 3
+    },
+    {
+      "repo": "kikuriyou/zenn-content",
+      "path": "articles/2603301911_openclaw-on-claude.md",
+      "size": 4839,
+      "passed": 1
+    },
+    {
+      "repo": "afiq-aswadi/kata-sr",
+      "path": "katas/CLAUDE.MD",
+      "size": 19946,
+      "passed": 5
+    },
+    {
+      "repo": "JuanDawd/portfolio",
+      "path": ".claude/CLAUDE.MD",
+      "size": 920,
+      "passed": 2
+    },
+    {
+      "repo": "enso-org/enso",
+      "path": "CLAUDE.md",
+      "size": 5263,
+      "passed": 5
+    },
+    {
+      "repo": "sauravtom/sauravtom.github.io",
+      "path": "_posts/2024-09-18-Code-Coffee-and-Claude.md",
+      "size": 6912,
+      "passed": 3
+    },
+    {
+      "repo": "revdotcom/fstalign",
+      "path": "CLAUDE.md",
+      "size": 5854,
+      "passed": 3
+    },
+    {
+      "repo": "neo4j-partners/neo4j-aws-cloudformation",
+      "path": "CLAUDE.md",
+      "size": 4596,
+      "passed": 5
+    },
+    {
+      "repo": "kenneth-liao/mcp-launchpad",
+      "path": "CLAUDE.md",
+      "size": 3704,
+      "passed": 4
+    },
+    {
+      "repo": "BlockSurvey/ballot",
+      "path": "CLAUDE.md",
+      "size": 4610,
+      "passed": 2
+    },
+    {
+      "repo": "JasonMaggard/wcag-audit",
+      "path": "Claude.md",
+      "size": 23354,
+      "passed": 7
+    },
+    {
+      "repo": "bedriyan/medkit-app",
+      "path": "CLAUDE.md",
+      "size": 7143,
+      "passed": 7
+    },
+    {
+      "repo": "dzlab/dzlab.github.io",
+      "path": "_posts/2025-05-12-peeking-under-the-hood-claude.md",
+      "size": 15141,
+      "passed": 5
+    },
+    {
+      "repo": "teddashh/clawd-lobster",
+      "path": "templates/workspace-types/project.claude.md",
+      "size": 383,
+      "passed": 2
+    },
+    {
+      "repo": "TesslateAI/OpenSail",
+      "path": "docs/app/components/chat/CLAUDE.md",
+      "size": 5251,
+      "passed": 4
+    },
+    {
+      "repo": "openglad/openglad",
+      "path": "CLAUDE.md",
+      "size": 8145,
+      "passed": 4
+    },
+    {
+      "repo": "davidrd123/bildung-2.0",
+      "path": "00-Notes/Chats/2026-04-14/JBreezy/2026-04-14_13-35-39_Claude_Chat_Claude.md",
+      "size": 167236,
+      "passed": 10
+    },
+    {
+      "repo": "apache/dolphinscheduler",
+      "path": "dolphinscheduler-master/CLAUDE.md",
+      "size": 6485,
+      "passed": 3
+    },
+    {
+      "repo": "rawatpranjal/papercutter",
+      "path": "CLAUDE.md",
+      "size": 1827,
+      "passed": 1
+    },
+    {
+      "repo": "jpavley/color-system-playground",
+      "path": "CLAUDE.md",
+      "size": 1925,
+      "passed": 1
+    },
+    {
+      "repo": "garrison-hq/garrison",
+      "path": "CLAUDE.md",
+      "size": 311,
+      "passed": 0
+    },
+    {
+      "repo": "vfiftyfive/kernel-gossip",
+      "path": "ci/claude.md",
+      "size": 534,
+      "passed": 1
+    },
+    {
+      "repo": "ModelEngine-Group/nexent",
+      "path": "CLAUDE.md",
+      "size": 6473,
+      "passed": 4
+    },
+    {
+      "repo": "hook0/hook0",
+      "path": "frontend/CLAUDE.md",
+      "size": 12758,
+      "passed": 7
+    },
+    {
+      "repo": "stho32/website-validator",
+      "path": "CLAUDE.md",
+      "size": 3246,
+      "passed": 2
+    },
+    {
+      "repo": "HassanSE/Hearts",
+      "path": "CLAUDE.md",
+      "size": 7638,
+      "passed": 4
+    },
+    {
+      "repo": "danielrosehill/NotebookLM-Custom-Prompts",
+      "path": "CLAUDE.md",
+      "size": 450,
+      "passed": 0
+    },
+    {
+      "repo": "henok321/knobel-manager-app",
+      "path": "CLAUDE.md",
+      "size": 11773,
+      "passed": 5
+    },
+    {
+      "repo": "mmorper/concerts",
+      "path": "CLAUDE.md",
+      "size": 3762,
+      "passed": 3
+    },
+    {
+      "repo": "4lm1r/MSX_Emulator",
+      "path": "CLAUDE.md",
+      "size": 3530,
+      "passed": 3
+    },
+    {
+      "repo": "anonymort/wardwestminster",
+      "path": "CLAUDE.md",
+      "size": 11307,
+      "passed": 5
+    },
+    {
+      "repo": "nodetool-ai/nodetool-lib-audio",
+      "path": "CLAUDE.md",
+      "size": 1046,
+      "passed": 2
+    },
+    {
+      "repo": "okoge-kaz/okoge-kaz.github.io",
+      "path": "CLAUDE.md",
+      "size": 1043,
+      "passed": 3
+    },
+    {
+      "repo": "Jorge-D-Robles/salk_lesson_scheduler",
+      "path": "CLAUDE.md",
+      "size": 5663,
+      "passed": 2
+    },
+    {
+      "repo": "HannesT117/claude-template",
+      "path": "CLAUDE.md",
+      "size": 1504,
+      "passed": 4
+    },
+    {
+      "repo": "terapyon/golf-score-manage",
+      "path": "CLAUDE.md",
+      "size": 1723,
+      "passed": 0
+    },
+    {
+      "repo": "benaskins/axon-memo",
+      "path": "CLAUDE.md",
+      "size": 1170,
+      "passed": 3
+    },
+    {
+      "repo": "RLuf/FazAI",
+      "path": "CLAUDE.md",
+      "size": 12843,
+      "passed": 6
+    },
+    {
+      "repo": "xavyo/xavyo-web",
+      "path": "CLAUDE.md",
+      "size": 4235,
+      "passed": 4
+    },
+    {
+      "repo": "mferretti/SeedStream",
+      "path": "CLAUDE.md",
+      "size": 6842,
+      "passed": 4
+    },
+    {
+      "repo": "mihnin/example1",
+      "path": "CLAUDE.md",
+      "size": 9960,
+      "passed": 4
+    },
+    {
+      "repo": "artemgetmann/Cortex",
+      "path": "CLAUDE.md",
+      "size": 12355,
+      "passed": 8
+    },
+    {
+      "repo": "paiml/mixed-rust-lean-ground-truth",
+      "path": "CLAUDE.md",
+      "size": 245,
+      "passed": 1
+    },
+    {
+      "repo": "YewFence/YewSeal",
+      "path": "CLAUDE.md",
+      "size": 23,
+      "passed": 0
+    },
+    {
+      "repo": "powerhouse-inc/vetra-cloud-package",
+      "path": "CLAUDE.md",
+      "size": 16054,
+      "passed": 7
+    },
+    {
+      "repo": "robwestz/SkiLLBuilDr",
+      "path": "CLAUDE.md",
+      "size": 4808,
+      "passed": 6
+    },
+    {
+      "repo": "mccabe93/7dfps",
+      "path": "CLAUDE.md",
+      "size": 2018,
+      "passed": 2
+    },
+    {
+      "repo": "jkavuncuoglu/contenta-content-management-mobile",
+      "path": "CLAUDE.md",
+      "size": 18712,
+      "passed": 6
+    },
+    {
+      "repo": "anthosx/collaborative-canvas",
+      "path": "CLAUDE.md",
+      "size": 13351,
+      "passed": 5
+    },
+    {
+      "repo": "MGhee/NovelReader",
+      "path": "CLAUDE.md",
+      "size": 3133,
+      "passed": 6
+    },
+    {
+      "repo": "Ansvar-Systems/Sierra-Leone-law-mcp",
+      "path": "CLAUDE.md",
+      "size": 3697,
+      "passed": 4
+    },
+    {
+      "repo": "kjunine/portmanteauly",
+      "path": "CLAUDE.md",
+      "size": 1479,
+      "passed": 2
+    },
+    {
+      "repo": "joshsmithxrm/ppds-docs",
+      "path": "CLAUDE.md",
+      "size": 951,
+      "passed": 2
+    },
+    {
+      "repo": "bradleylab/tanager-isofit",
+      "path": "CLAUDE.md",
+      "size": 2509,
+      "passed": 3
+    },
+    {
+      "repo": "doublegate/DS-1_Plans",
+      "path": "CLAUDE.md",
+      "size": 15617,
+      "passed": 9
+    },
+    {
+      "repo": "bainblan/KnockLock",
+      "path": "CLAUDE.md",
+      "size": 1539,
+      "passed": 1
+    },
+    {
+      "repo": "tanis226-hue/operator-agent",
+      "path": "CLAUDE.md",
+      "size": 4400,
+      "passed": 7
+    },
+    {
+      "repo": "bsneider/ai-studio-course",
+      "path": "CLAUDE.md",
+      "size": 2207,
+      "passed": 2
+    },
+    {
+      "repo": "vernaillen/vue-fft-visualizer",
+      "path": "CLAUDE.md",
+      "size": 1169,
+      "passed": 1
+    },
+    {
+      "repo": "jonzarecki/groundwork",
+      "path": "CLAUDE.md",
+      "size": 25163,
+      "passed": 7
+    },
+    {
+      "repo": "Vidroazra/daviddiaz_website",
+      "path": "CLAUDE.md",
+      "size": 2342,
+      "passed": 3
+    },
+    {
+      "repo": "JamesPrial/go-reddit-storage",
+      "path": "CLAUDE.md",
+      "size": 5236,
+      "passed": 2
+    },
+    {
+      "repo": "krzysztofdudek/Huginn",
+      "path": "CLAUDE.md",
+      "size": 7813,
+      "passed": 6
+    },
+    {
+      "repo": "woditschka/confine-ai",
+      "path": "CLAUDE.md",
+      "size": 7637,
+      "passed": 6
+    },
+    {
+      "repo": "petems/go-s3-uploader",
+      "path": "CLAUDE.md",
+      "size": 3590,
+      "passed": 2
+    },
+    {
+      "repo": "debrief/debrief-future",
+      "path": "CLAUDE.md",
+      "size": 21686,
+      "passed": 8
+    },
+    {
+      "repo": "maciekgangus/MinecraftPlugin",
+      "path": "CLAUDE.md",
+      "size": 2200,
+      "passed": 2
+    },
+    {
+      "repo": "larsvaerland/JobPipe",
+      "path": "CLAUDE.md",
+      "size": 20528,
+      "passed": 10
+    },
+    {
+      "repo": "tatinc23/retro-blaster-OG",
+      "path": "CLAUDE.md",
+      "size": 1508,
+      "passed": 2
+    },
+    {
+      "repo": "TuroYT/Armature",
+      "path": "CLAUDE.md",
+      "size": 9651,
+      "passed": 7
+    },
+    {
+      "repo": "Arqenor/arqenor",
+      "path": "CLAUDE.md",
+      "size": 13831,
+      "passed": 7
+    },
+    {
+      "repo": "carl10086/ys-powers",
+      "path": "CLAUDE.md",
+      "size": 1656,
+      "passed": 1
+    },
+    {
+      "repo": "flexion/forms-lab",
+      "path": "CLAUDE.md",
+      "size": 11395,
+      "passed": 7
+    },
+    {
+      "repo": "bitplane/blkcache",
+      "path": "CLAUDE.md",
+      "size": 4571,
+      "passed": 4
+    },
+    {
+      "repo": "Claude-Code-Community-Ireland/claude-code-resources",
+      "path": "claude-md/frontend/verteilte/CLAUDE.md",
+      "size": 12349,
+      "passed": 3
+    },
+    {
+      "repo": "douglaz/ralph-burning",
+      "path": ".ralph/projects/process-backend-adapter/loops/014-completion/20260315004731-final-review-votes-claude.md",
+      "size": 2303,
+      "passed": 1
+    },
+    {
+      "repo": "ZgsNat/Financial-Wellness-RAG-AI-Chatbot",
+      "path": "planning/chat-clear-req-with-claude.md",
+      "size": 17248,
+      "passed": 6
+    },
+    {
+      "repo": "TianyiDataScience/humanize",
+      "path": "CLAUDE.md",
+      "size": 893,
+      "passed": 0
+    },
+    {
+      "repo": "oriolrius/npm-cli",
+      "path": "src/npm_cli/CLAUDE.md",
+      "size": 2108,
+      "passed": 3
+    },
+    {
+      "repo": "maxpowers1/av1-tui-starter",
+      "path": "template/project/CLAUDE.md.jinja",
+      "size": 2795,
+      "passed": 3
+    },
+    {
+      "repo": "giuseppe99barchetta/SuggestArr",
+      "path": "CLAUDE.md",
+      "size": 1462,
+      "passed": 4
+    },
+    {
+      "repo": "sysnet4admin/talks",
+      "path": "Korea-Community/2025-CNKCD/CLAUDE.md",
+      "size": 5069,
+      "passed": 1
+    },
+    {
+      "repo": "manifoldlogic/crewchief",
+      "path": "docs/CLAUDE.md",
+      "size": 118,
+      "passed": 0
+    },
+    {
+      "repo": "INNERJOINT/HarnessSkills",
+      "path": "docs/CLAUDE.md",
+      "size": 3529,
+      "passed": 4
+    },
+    {
+      "repo": "olafkfreund/CC_nix",
+      "path": ".claude/CLAUDE.md",
+      "size": 23800,
+      "passed": 7
+    },
+    {
+      "repo": "makhin/PhotoBank",
+      "path": "frontend/CLAUDE.md",
+      "size": 1257,
+      "passed": 2
+    },
+    {
+      "repo": "brc/configs",
+      "path": "CLAUDE.md",
+      "size": 3654,
+      "passed": 4
+    },
+    {
+      "repo": "fmidev/RoadSurf",
+      "path": "CLAUDE.md",
+      "size": 4457,
+      "passed": 2
+    },
+    {
+      "repo": "kotobukid/django_bridge",
+      "path": "analyzer/CLAUDE.md",
+      "size": 1178,
+      "passed": 0
+    },
+    {
+      "repo": "paidinesh7/onepager",
+      "path": "CLAUDE.md",
+      "size": 62580,
+      "passed": 8
+    },
+    {
+      "repo": "anant-kaushik/anantkaushik.com",
+      "path": "CLAUDE.md",
+      "size": 2681,
+      "passed": 3
+    },
+    {
+      "repo": "fujiwara/homebrew-tap",
+      "path": "CLAUDE.md",
+      "size": 2600,
+      "passed": 4
+    },
+    {
+      "repo": "MxIris-Reverse-Engineering/RuntimeViewer",
+      "path": "CLAUDE.md",
+      "size": 19372,
+      "passed": 3
+    },
+    {
+      "repo": "ClayCampaigne/hypercubes",
+      "path": "CLAUDE.md",
+      "size": 2328,
+      "passed": 2
+    },
+    {
+      "repo": "pnts/andreamignolo.com",
+      "path": "CLAUDE.md",
+      "size": 3857,
+      "passed": 3
+    },
+    {
+      "repo": "chenenpei/astro-md-theme",
+      "path": "CLAUDE.md",
+      "size": 4080,
+      "passed": 4
+    },
+    {
+      "repo": "pablosproject/pablosproject.com",
+      "path": "CLAUDE.md",
+      "size": 3004,
+      "passed": 2
+    },
+    {
+      "repo": "KonnorKooi/quiz-app",
+      "path": "CLAUDE.md",
+      "size": 6544,
+      "passed": 4
+    },
+    {
+      "repo": "geohussain/crowdfunding",
+      "path": "CLAUDE.md",
+      "size": 14510,
+      "passed": 4
+    },
+    {
+      "repo": "BastianSandovalUwU/PoochyDex",
+      "path": "CLAUDE.md",
+      "size": 6367,
+      "passed": 4
+    },
+    {
+      "repo": "Kjdragan/universal_agent",
+      "path": "CLAUDE.md",
+      "size": 35041,
+      "passed": 8
+    },
+    {
+      "repo": "stephennmiller/Mechatronics-Project",
+      "path": "CLAUDE.md",
+      "size": 3610,
+      "passed": 4
+    },
+    {
+      "repo": "kybouw/allocado",
+      "path": "CLAUDE.md",
+      "size": 2022,
+      "passed": 3
+    },
+    {
+      "repo": "IshemZ/solkant",
+      "path": "CLAUDE.md",
+      "size": 6164,
+      "passed": 3
+    },
+    {
+      "repo": "BartlomiejSadza/TTSAW",
+      "path": "CLAUDE.md",
+      "size": 2939,
+      "passed": 3
+    },
+    {
+      "repo": "stormwings/quake_wallet",
+      "path": "CLAUDE.md",
+      "size": 6753,
+      "passed": 3
+    },
+    {
+      "repo": "lakhi/health_in_society_research_network",
+      "path": "CLAUDE.md",
+      "size": 3278,
+      "passed": 3
+    },
+    {
+      "repo": "nutrisyncmvp/nutrisync",
+      "path": "CLAUDE.md",
+      "size": 395,
+      "passed": 0
+    },
+    {
+      "repo": "camilalonart/camilalonart",
+      "path": "CLAUDE.md",
+      "size": 5477,
+      "passed": 2
+    },
+    {
+      "repo": "nauticalab/orcapod-python",
+      "path": "CLAUDE.md",
+      "size": 15105,
+      "passed": 8
+    },
+    {
+      "repo": "Auxx-Ai/auxxai-apps",
+      "path": "CLAUDE.md",
+      "size": 1492,
+      "passed": 2
+    },
+    {
+      "repo": "nuin/selfspy3",
+      "path": "CLAUDE.md",
+      "size": 8375,
+      "passed": 5
+    },
+    {
+      "repo": "spydmobile/house_heating",
+      "path": "CLAUDE.md",
+      "size": 1821,
+      "passed": 2
+    },
+    {
+      "repo": "FabriAgulles/t2xlabs-web",
+      "path": "CLAUDE.md",
+      "size": 2209,
+      "passed": 2
+    },
+    {
+      "repo": "salimomrani/trucktrack",
+      "path": "CLAUDE.md",
+      "size": 11693,
+      "passed": 4
+    },
+    {
+      "repo": "Ap4chee/PentestAI",
+      "path": "CLAUDE.md",
+      "size": 2366,
+      "passed": 3
+    },
+    {
+      "repo": "martinsantos/um25",
+      "path": "CLAUDE.md",
+      "size": 15315,
+      "passed": 4
+    },
+    {
+      "repo": "artemave/mini-meet",
+      "path": "CLAUDE.md",
+      "size": 9326,
+      "passed": 4
+    },
+    {
+      "repo": "alperenkarakaya/ai_word_generator",
+      "path": "CLAUDE.md",
+      "size": 320,
+      "passed": 0
+    },
+    {
+      "repo": "SanyamWadhwa07/PaperMind",
+      "path": "CLAUDE.md",
+      "size": 15149,
+      "passed": 5
+    },
+    {
+      "repo": "erlandsen-tech/naoutdoor_new",
+      "path": "CLAUDE.md",
+      "size": 5865,
+      "passed": 5
+    },
+    {
+      "repo": "arcade-cabinet/rivers-of-reckoning",
+      "path": "CLAUDE.md",
+      "size": 6648,
+      "passed": 5
+    },
+    {
+      "repo": "minho83/wikibot-kakao",
+      "path": "CLAUDE.md",
+      "size": 3212,
+      "passed": 2
+    },
+    {
+      "repo": "Gravikko/nft-marketplace",
+      "path": "CLAUDE.md",
+      "size": 12681,
+      "passed": 6
+    },
+    {
+      "repo": "joshuarg007/quanta",
+      "path": "CLAUDE.md",
+      "size": 11255,
+      "passed": 7
+    },
+    {
+      "repo": "ChristianMThomas/Timenest",
+      "path": "CLAUDE.md",
+      "size": 6516,
+      "passed": 2
+    },
+    {
+      "repo": "simonrw/lbtree",
+      "path": "CLAUDE.md",
+      "size": 4364,
+      "passed": 3
+    },
+    {
+      "repo": "m4ndolore/mc_site",
+      "path": "CLAUDE.md",
+      "size": 1012,
+      "passed": 2
+    },
+    {
+      "repo": "Cybersoulja/AetherRPG",
+      "path": "CLAUDE.md",
+      "size": 7868,
+      "passed": 4
+    },
+    {
+      "repo": "huangf06/LifeOS",
+      "path": "CLAUDE.md",
+      "size": 12262,
+      "passed": 4
+    },
+    {
+      "repo": "ErnestoCobos/Infra",
+      "path": "CLAUDE.md",
+      "size": 1031,
+      "passed": 2
+    },
+    {
+      "repo": "hoangluong202/my_wallet",
+      "path": "CLAUDE.md",
+      "size": 116,
+      "passed": 0
+    },
+    {
+      "repo": "GONNIM/upbit-tradebot-mvp",
+      "path": "CLAUDE.md",
+      "size": 4919,
+      "passed": 2
+    },
+    {
+      "repo": "TIHLDE/Proton",
+      "path": "CLAUDE.md",
+      "size": 2577,
+      "passed": 4
+    },
+    {
+      "repo": "adrioui/musiqasik",
+      "path": "CLAUDE.md",
+      "size": 4234,
+      "passed": 5
+    },
+    {
+      "repo": "hec8897/dividend-logbook",
+      "path": "CLAUDE.md",
+      "size": 5319,
+      "passed": 2
+    },
+    {
+      "repo": "Dokotela/bw-amr-ig",
+      "path": "CLAUDE.md",
+      "size": 7022,
+      "passed": 2
+    },
+    {
+      "repo": "jonatha1992/api_logistica",
+      "path": "CLAUDE.md",
+      "size": 4906,
+      "passed": 4
+    },
+    {
+      "repo": "sharathannaiah/shivlink",
+      "path": "CLAUDE.md",
+      "size": 3387,
+      "passed": 4
+    },
+    {
+      "repo": "tranchida/spahtmx",
+      "path": "CLAUDE.md",
+      "size": 2698,
+      "passed": 3
+    },
+    {
+      "repo": "whiteyhat/quantik-frontend",
+      "path": ".climpire/CLAUDE.md",
+      "size": 310,
+      "passed": 0
+    },
+    {
+      "repo": "HermeticOrmus/LibreFinTech-Claude-Code",
+      "path": "templates/CLAUDE.md",
+      "size": 351,
+      "passed": 2
+    },
+    {
+      "repo": "LiberaFatum/claude-configuration",
+      "path": "templates/CLAUDE.md",
+      "size": 5546,
+      "passed": 10
+    },
+    {
+      "repo": "bojanrajkovic/mcp-paprika",
+      "path": "src/tools/CLAUDE.md",
+      "size": 8039,
+      "passed": 3
+    },
+    {
+      "repo": "Bizzy211/aes-bizzy",
+      "path": "templates/CLAUDE.md",
+      "size": 3286,
+      "passed": 7
+    },
+    {
+      "repo": "fellenbrais1/backgammon_mvp",
+      "path": "CLAUDE.md",
+      "size": 885,
+      "passed": 2
+    },
+    {
+      "repo": "johnpanaccione/weekly-rollup-routine",
+      "path": "CLAUDE.md",
+      "size": 12996,
+      "passed": 10
+    },
+    {
+      "repo": "Sugo163/reversi_2",
+      "path": "CLAUDE.md",
+      "size": 2621,
+      "passed": 0
+    },
+    {
+      "repo": "akameswaran/voice-user",
+      "path": "CLAUDE.md",
+      "size": 1922,
+      "passed": 4
+    },
+    {
+      "repo": "warzrag/Linktracker",
+      "path": "CLAUDE.md",
+      "size": 1159,
+      "passed": 0
+    },
+    {
+      "repo": "tanaka-lusengo/tidy-ai",
+      "path": "CLAUDE.md",
+      "size": 6603,
+      "passed": 5
+    },
+    {
+      "repo": "DouglasDans/raspiberry-youtube-player",
+      "path": "CLAUDE.md",
+      "size": 6973,
+      "passed": 2
+    },
+    {
+      "repo": "ed-insights-ai/datascience-ai-exploratory",
+      "path": "CLAUDE.md",
+      "size": 1249,
+      "passed": 2
+    },
+    {
+      "repo": "Jang99u/visualize-blockchain",
+      "path": "CLAUDE.md",
+      "size": 1814,
+      "passed": 4
+    },
+    {
+      "repo": "jaydenleung128/lachlan-leung-website",
+      "path": "CLAUDE.md",
+      "size": 174,
+      "passed": 0
+    },
+    {
+      "repo": "waylonkenning/pilotpal",
+      "path": "CLAUDE.md",
+      "size": 1111,
+      "passed": 3
+    },
+    {
+      "repo": "lapinChiro/rb_to_ts",
+      "path": "CLAUDE.md",
+      "size": 4842,
+      "passed": 2
+    },
+    {
+      "repo": "mupt-ai/dari-skill",
+      "path": "CLAUDE.md",
+      "size": 2122,
+      "passed": 3
+    },
+    {
+      "repo": "hungerbk/job-assistant",
+      "path": "CLAUDE.md",
+      "size": 891,
+      "passed": 1
+    },
+    {
+      "repo": "charrus/tra-web",
+      "path": "CLAUDE.md",
+      "size": 2729,
+      "passed": 5
+    },
+    {
+      "repo": "Damfler/Invest-Dekstop-Watcher",
+      "path": "CLAUDE.md",
+      "size": 21251,
+      "passed": 4
+    },
+    {
+      "repo": "MickaelDiaz/md2pdf",
+      "path": "CLAUDE.md",
+      "size": 7101,
+      "passed": 4
+    },
+    {
+      "repo": "TortoiseWolfe/Auto-Blender",
+      "path": "CLAUDE.md",
+      "size": 760,
+      "passed": 2
+    },
+    {
+      "repo": "igotstatik/bowling-rag",
+      "path": "CLAUDE.md",
+      "size": 8500,
+      "passed": 4
+    },
+    {
+      "repo": "weaties/toar-warehouse",
+      "path": "CLAUDE.md",
+      "size": 13357,
+      "passed": 4
+    },
+    {
+      "repo": "dongniw-auto/stardust",
+      "path": "CLAUDE.md",
+      "size": 240,
+      "passed": 1
+    },
+    {
+      "repo": "brave88868/ai_tools_hub",
+      "path": "CLAUDE.md",
+      "size": 5551,
+      "passed": 1
+    },
+    {
+      "repo": "avantifellows/link-shortener",
+      "path": "CLAUDE.md",
+      "size": 7079,
+      "passed": 6
+    },
+    {
+      "repo": "JinTanba/polyaave-contract-dev",
+      "path": "CLAUDE.md",
+      "size": 4514,
+      "passed": 3
+    },
+    {
+      "repo": "joanmarcriera/ai-factory",
+      "path": "CLAUDE.md",
+      "size": 2706,
+      "passed": 4
+    },
+    {
+      "repo": "tkhr0/multi-agent-jin",
+      "path": "CLAUDE.md",
+      "size": 1492,
+      "passed": 0
+    },
+    {
+      "repo": "janhesters/aidd-jan",
+      "path": "CLAUDE.md",
+      "size": 1452,
+      "passed": 4
+    },
+    {
+      "repo": "semyenov/graphql-microservices",
+      "path": "CLAUDE.md",
+      "size": 19009,
+      "passed": 6
+    },
+    {
+      "repo": "vlouvet/NeonBench",
+      "path": "CLAUDE.md",
+      "size": 10779,
+      "passed": 9
+    },
+    {
+      "repo": "SaxophoneTrom/life-games",
+      "path": "CLAUDE.md",
+      "size": 9218,
+      "passed": 3
+    },
+    {
+      "repo": "kittypony123/dax-orchestrator",
+      "path": "CLAUDE.md",
+      "size": 13336,
+      "passed": 6
+    },
+    {
+      "repo": "kevinold/pocketflow-lambda-rs-template",
+      "path": "CLAUDE.md",
+      "size": 5080,
+      "passed": 3
+    },
+    {
+      "repo": "moonjab-dot-com/try-moonjab-com",
+      "path": "CLAUDE.md",
+      "size": 1128,
+      "passed": 1
+    },
+    {
+      "repo": "rick-liyue-huang/Comprehensive-Microservices-WebApp",
+      "path": "CLAUDE.md",
+      "size": 1993,
+      "passed": 0
+    },
+    {
+      "repo": "fliptoback/CalcpadCE",
+      "path": "Setup/AI/Work/CALCPAD_LANGUAGE_REFERENCE_FOR_CLAUDE.md",
+      "size": 33787,
+      "passed": 4
+    },
+    {
+      "repo": "Hemaraja9994/audioslp_kit",
+      "path": "CLAUDE.md",
+      "size": 7143,
+      "passed": 7
+    },
+    {
+      "repo": "gabrielmoreira/agent-skills-mirror",
+      "path": "mirrors/repos/ModelEngine-Group@nexent/CLAUDE.md",
+      "size": 6473,
+      "passed": 4
+    },
+    {
+      "repo": "nodetool-ai/nodetool-lib-ml",
+      "path": "CLAUDE.md",
+      "size": 1046,
+      "passed": 2
+    },
+    {
+      "repo": "nodetool-ai/nodetool-apple",
+      "path": "CLAUDE.md",
+      "size": 1046,
+      "passed": 2
+    },
+    {
+      "repo": "nodetool-ai/nodetool-lib-image",
+      "path": "CLAUDE.md",
+      "size": 1046,
+      "passed": 2
+    },
+    {
+      "repo": "nodetool-ai/nodetool-lib-file",
+      "path": "CLAUDE.md",
+      "size": 1046,
+      "passed": 2
+    },
+    {
+      "repo": "HannesT117/claude-template",
+      "path": ".claude/CLAUDE.md",
+      "size": 1504,
+      "passed": 4
+    },
+    {
+      "repo": "austin-smith/better-azure-devops",
+      "path": "CLAUDE.md",
+      "size": 23,
+      "passed": 0
+    },
+    {
+      "repo": "nasirus/pytk-ai",
+      "path": "CLAUDE.md",
+      "size": 23,
+      "passed": 0
+    },
+    {
+      "repo": "GrowthFlowEngineering/Enterprise-AI-Transformation---Boook---interactive",
+      "path": "CLAUDE.md",
+      "size": 23,
+      "passed": 0
+    },
+    {
+      "repo": "powerhouse-inc/vetra-test",
+      "path": "CLAUDE.md",
+      "size": 16054,
+      "passed": 7
+    },
+    {
+      "repo": "sheaksadi/verteilte",
+      "path": "claude.md",
+      "size": 12349,
+      "passed": 3
+    },
+    {
+      "repo": "Fatihk239/ai_word_generator",
+      "path": "CLAUDE.md",
+      "size": 320,
+      "passed": 0
+    },
+    {
+      "repo": "fellenbrais1/backgammon_deploy",
+      "path": "CLAUDE.md",
+      "size": 885,
+      "passed": 2
+    },
+    {
+      "repo": "nanocoai/nanoclaw",
+      "path": "groups/main/CLAUDE.md",
+      "size": 11463,
+      "passed": 6
+    },
+    {
+      "repo": "PRQL/prql",
+      "path": "CLAUDE.md",
+      "size": 3760,
+      "passed": 3
+    },
+    {
+      "repo": "AyayaXiaowang/Ayaya_Miliastra_Editor",
+      "path": "private_extensions/ugc_file_tools/claude.md",
+      "size": 3607,
+      "passed": 2
+    },
+    {
+      "repo": "loulanyue/awesome-claude-notes",
+      "path": "docs/ja-JP/examples/user-CLAUDE.md",
+      "size": 2044,
+      "passed": 4
+    },
+    {
+      "repo": "Davixk/open-webui-extensions",
+      "path": "pipelines/auto_claude.md",
+      "size": 5175,
+      "passed": 5
+    },
+    {
+      "repo": "gitpod-io/gitpod",
+      "path": "components/local-app/CLAUDE.md",
+      "size": 126,
+      "passed": 0
+    },
+    {
+      "repo": "mehmetext/skelenest",
+      "path": "src/templates/init/CLAUDE.md.ejs",
+      "size": 639,
+      "passed": 3
+    },
+    {
+      "repo": "SaminRules/EPC-Gen2-Simulation-progress2",
+      "path": "README_claude.md",
+      "size": 1405,
+      "passed": 2
+    },
+    {
+      "repo": "eriks-briedis/claude-memory",
+      "path": "src/templates/CLAUDE.md.tmpl",
+      "size": 1962,
+      "passed": 4
+    },
+    {
+      "repo": "Realrandombacon/genoresearch",
+      "path": "verified_by_claude.md",
+      "size": 9350,
+      "passed": 2
+    },
+    {
+      "repo": "imserhatdemir/Claude-Skills",
+      "path": "init-claude.md",
+      "size": 5550,
+      "passed": 7
+    },
+    {
+      "repo": "area44/SYWYKE",
+      "path": "src/content/sites/claude.md",
+      "size": 212,
+      "passed": 0
+    },
+    {
+      "repo": "leftonbo/eel-rpg-game",
+      "path": "docs/drafts/new-boss-suggestion-claude.md",
+      "size": 2214,
+      "passed": 1
+    },
+    {
+      "repo": "DnaCalc/Foundation",
+      "path": "prompts/runs/20260303-093804-xll-non-interesting-pack-pass-02-fec/responses/02_claude.md",
+      "size": 25043,
+      "passed": 5
+    },
+    {
+      "repo": "anthonyo1978/taketwo-ndis",
+      "path": "claude.md",
+      "size": 2760,
+      "passed": 6
+    },
+    {
+      "repo": "dpraj007/Daytona_hackSprint",
+      "path": "docs/ANTHROPIC_CLAUDE.md",
+      "size": 6999,
+      "passed": 6
+    },
+    {
+      "repo": "johnzfitch/claude-wiki",
+      "path": "15-Claude-AI-Features/customer-story-codewords-claude.md",
+      "size": 19948,
+      "passed": 3
+    },
+    {
+      "repo": "chfourie/obsidian-journal-folder",
+      "path": "CLAUDE.md",
+      "size": 15111,
+      "passed": 6
+    },
+    {
+      "repo": "premkung87-star/kaset-atlas",
+      "path": "CLAUDE.md.bak-20260429",
+      "size": 4630,
+      "passed": 5
+    },
+    {
+      "repo": "poong92/jepo",
+      "path": "templates/CLAUDE.md.template",
+      "size": 1703,
+      "passed": 2
+    },
+    {
+      "repo": "Melvynx/aiblueprint-cc-template",
+      "path": ".claude/output-styles/jean-claude.md",
+      "size": 1984,
+      "passed": 4
+    },
+    {
+      "repo": "yhun1542/ares-audit-evidence-20260510",
+      "path": "02_SOURCE_PARTITIONS/08_historical_versions/files/home__ubuntu__ares_audit_20260402__github__aub-ec2-full-backup__baseline__reports__4ai_council/20260103_013528_claude.md",
+      "size": 6382,
+      "passed": 0
+    },
+    {
+      "repo": "pmcp/nuxt-crouton",
+      "path": "packages/crouton-bookings/CLAUDE.md",
+      "size": 7782,
+      "passed": 4
+    },
+    {
+      "repo": "stibiums/terminator_task_manager",
+      "path": "claude.md",
+      "size": 8309,
+      "passed": 1
+    },
+    {
+      "repo": "ohnotnow/claude-speaks",
+      "path": "CLAUDE.md",
+      "size": 13356,
+      "passed": 7
+    },
+    {
+      "repo": "CoffeeKumazaki/minecraft_addon_analyzer",
+      "path": "CLAUDE.md",
+      "size": 3056,
+      "passed": 3
+    },
+    {
+      "repo": "hughdbrown/samesame-rolling",
+      "path": "CLAUDE.md",
+      "size": 3385,
+      "passed": 3
+    },
+    {
+      "repo": "joxtoyod/sourcebook",
+      "path": "CLAUDE.md",
+      "size": 4452,
+      "passed": 3
+    },
+    {
+      "repo": "jason-c-dev/aws-coworker-enterprise",
+      "path": "CLAUDE.md",
+      "size": 16085,
+      "passed": 8
+    },
+    {
+      "repo": "liadgez/PostWriter",
+      "path": "CLAUDE.md",
+      "size": 11450,
+      "passed": 3
+    },
+    {
+      "repo": "alisonjenkins/neovim-nix-flake",
+      "path": "CLAUDE.md",
+      "size": 4865,
+      "passed": 3
+    },
+    {
+      "repo": "augmented-os/convex-skills",
+      "path": "convex-architecture/resources/templates/CLAUDE.md.md",
+      "size": 4052,
+      "passed": 3
+    },
+    {
+      "repo": "stellarshenson/streamlit_chat_input_fileupload",
+      "path": ".claude/CLAUDE.md",
+      "size": 1089,
+      "passed": 2
+    },
+    {
+      "repo": "sensei-hacker/inav-claude",
+      "path": ".claude/agents/CLAUDE.md",
+      "size": 6789,
+      "passed": 6
+    },
+    {
+      "repo": "Laurence-042/anora",
+      "path": "doc/archive/story-claude.md",
+      "size": 19661,
+      "passed": 2
+    },
+    {
+      "repo": "klleon/web-sdk-docs",
+      "path": "CLAUDE.md",
+      "size": 6671,
+      "passed": 3
+    },
+    {
+      "repo": "Nikojuu/putiikkipalvelu-SDK-template",
+      "path": "CLAUDE.md",
+      "size": 7365,
+      "passed": 3
+    },
+    {
+      "repo": "onsager-ai/onsager",
+      "path": "CLAUDE.md",
+      "size": 23657,
+      "passed": 9
+    },
+    {
+      "repo": "state-of-infer/unique-luis",
+      "path": "CLAUDE.md",
+      "size": 5785,
+      "passed": 4
+    },
+    {
+      "repo": "neupauer/hub.nsane.digital",
+      "path": "CLAUDE.md",
+      "size": 2273,
+      "passed": 3
+    },
+    {
+      "repo": "thejasrao262003/TurboQuant-Lab",
+      "path": "CLAUDE.md",
+      "size": 5106,
+      "passed": 4
+    },
+    {
+      "repo": "akodkod/eslint-plugin-sane",
+      "path": "CLAUDE.md",
+      "size": 1106,
+      "passed": 3
+    },
+    {
+      "repo": "aiexpertscorner/CatchRank-",
+      "path": "CLAUDE.md",
+      "size": 31806,
+      "passed": 6
+    },
+    {
+      "repo": "keiya/s2t",
+      "path": "CLAUDE.md",
+      "size": 9771,
+      "passed": 4
+    },
+    {
+      "repo": "drothermel/nl-code",
+      "path": "CLAUDE.md",
+      "size": 681,
+      "passed": 1
+    },
+    {
+      "repo": "kennetharcenio/kanban-flow",
+      "path": "CLAUDE.md",
+      "size": 2778,
+      "passed": 4
+    },
+    {
+      "repo": "claudemyburgh/tokern-forge",
+      "path": "CLAUDE.md",
+      "size": 41768,
+      "passed": 10
+    },
+    {
+      "repo": "motoya-k/tsundoc",
+      "path": "CLAUDE.md",
+      "size": 2368,
+      "passed": 1
+    },
+    {
+      "repo": "stellaconcepts/bc-opod-mini",
+      "path": "CLAUDE.md",
+      "size": 3555,
+      "passed": 2
+    },
+    {
+      "repo": "marcopollivier/claude-migration-framework",
+      "path": "CLAUDE.md",
+      "size": 4168,
+      "passed": 2
+    },
+    {
+      "repo": "pautva/bgs-sensor-data-snapshots",
+      "path": "CLAUDE.md",
+      "size": 7774,
+      "passed": 5
+    },
+    {
+      "repo": "tholum/eyetraining",
+      "path": "CLAUDE.md",
+      "size": 10099,
+      "passed": 4
+    },
+    {
+      "repo": "kingkong0905/my-claude-code",
+      "path": "CLAUDE.md",
+      "size": 1790,
+      "passed": 3
+    },
+    {
+      "repo": "kiernan-dev/kiernan-cloud-landing",
+      "path": "CLAUDE.md",
+      "size": 1635,
+      "passed": 2
+    },
+    {
+      "repo": "githipo/vibecheck",
+      "path": "CLAUDE.md",
+      "size": 12431,
+      "passed": 6
+    },
+    {
+      "repo": "osawata36/suica-game-ai",
+      "path": "CLAUDE.md",
+      "size": 2794,
+      "passed": 5
+    },
+    {
+      "repo": "Deco-Project-26-01/demo-repository",
+      "path": "CLAUDE.md",
+      "size": 10621,
+      "passed": 4
+    },
+    {
+      "repo": "Robertluo12138/news_scraper",
+      "path": "CLAUDE.md",
+      "size": 3846,
+      "passed": 3
+    },
+    {
+      "repo": "cadieuxj/Developpment_App",
+      "path": "CLAUDE.md",
+      "size": 21221,
+      "passed": 8
+    },
+    {
+      "repo": "Vladimir-Maj/Site-web-RDS",
+      "path": "CLAUDE.md",
+      "size": 11551,
+      "passed": 5
+    },
+    {
+      "repo": "Arose-Niazi/discord-github-issues-bot",
+      "path": "CLAUDE.md",
+      "size": 1161,
+      "passed": 2
+    },
+    {
+      "repo": "htooayelwinict/lego_langgraph",
+      "path": "CLAUDE.md",
+      "size": 3944,
+      "passed": 2
+    },
+    {
+      "repo": "nizarmah/nitpicker",
+      "path": "CLAUDE.md",
+      "size": 826,
+      "passed": 2
+    },
+    {
+      "repo": "jiezhuzzz/nice",
+      "path": "CLAUDE.md",
+      "size": 2610,
+      "passed": 3
+    },
+    {
+      "repo": "reinthal/about-emergent-misalignment",
+      "path": "CLAUDE.md",
+      "size": 285,
+      "passed": 2
+    },
+    {
+      "repo": "SoyAndresTrujillo/sign-language-translator",
+      "path": "CLAUDE.md",
+      "size": 4147,
+      "passed": 5
+    },
+    {
+      "repo": "eastseymour/conduit",
+      "path": "CLAUDE.md",
+      "size": 24057,
+      "passed": 7
+    },
+    {
+      "repo": "eieraso/my-app",
+      "path": "CLAUDE.md",
+      "size": 17468,
+      "passed": 4
+    },
+    {
+      "repo": "YuuRiLee/snack-storyteller",
+      "path": "CLAUDE.md",
+      "size": 40990,
+      "passed": 6
+    },
+    {
+      "repo": "pmarreddy/StructuralOWF",
+      "path": "CLAUDE.md",
+      "size": 2567,
+      "passed": 2
+    },
+    {
+      "repo": "poke-key/vehicle-net",
+      "path": "CLAUDE.md",
+      "size": 5941,
+      "passed": 3
+    },
+    {
+      "repo": "openhive-network/component-binary-view",
+      "path": "CLAUDE.md",
+      "size": 4477,
+      "passed": 4
+    },
+    {
+      "repo": "albvar/rrtq-pcap-demo",
+      "path": "CLAUDE.md",
+      "size": 2890,
+      "passed": 4
+    },
+    {
+      "repo": "NextNodeSolutionsArchives/project-generator",
+      "path": "CLAUDE.md",
+      "size": 4667,
+      "passed": 5
+    },
+    {
+      "repo": "ziontrafficservicos/zion-task-copia",
+      "path": "CLAUDE.md",
+      "size": 6965,
+      "passed": 2
+    },
+    {
+      "repo": "CaptainCrouton89/ofs",
+      "path": "CLAUDE.md",
+      "size": 1844,
+      "passed": 4
+    },
+    {
+      "repo": "Ishit-Parikh/CareerOS",
+      "path": "CLAUDE.md",
+      "size": 3720,
+      "passed": 3
+    },
+    {
+      "repo": "PaulTreanor/taispeain",
+      "path": "CLAUDE.md",
+      "size": 936,
+      "passed": 0
+    },
+    {
+      "repo": "logitrackorg/logitrack",
+      "path": "CLAUDE.md",
+      "size": 29282,
+      "passed": 6
+    },
+    {
+      "repo": "james-heidi/enterprise-fastapi-template",
+      "path": "CLAUDE.md",
+      "size": 45,
+      "passed": 0
+    },
+    {
+      "repo": "berrunder/finance-tracker",
+      "path": "CLAUDE.md",
+      "size": 3453,
+      "passed": 5
+    },
+    {
+      "repo": "Bozhidar-Vangelov/kolata",
+      "path": "CLAUDE.md",
+      "size": 2201,
+      "passed": 4
+    },
+    {
+      "repo": "marcushyett/query-space",
+      "path": "Claude.md",
+      "size": 3856,
+      "passed": 3
+    },
+    {
+      "repo": "emersonfelipesp/proxbox-api",
+      "path": "proxbox_api/enum/netbox/dcim/CLAUDE.md",
+      "size": 572,
+      "passed": 1
+    },
+    {
+      "repo": "KibaScan/kiba-app",
+      "path": "src/services/CLAUDE.md",
+      "size": 1033,
+      "passed": 1
+    },
+    {
+      "repo": "Snider/Mining",
+      "path": "miner/workers/CLAUDE.md",
+      "size": 3098,
+      "passed": 3
+    },
+    {
+      "repo": "canduk910/auto_stock",
+      "path": "src/CLAUDE.md",
+      "size": 1586,
+      "passed": 1
+    },
+    {
+      "repo": "eaglhuang/cocos_new",
+      "path": "CLAUDE.md",
+      "size": 1409,
+      "passed": 1
+    },
+    {
+      "repo": "mfmezger/ai_agent_dotfiles",
+      "path": "claude/.claude/CLAUDE.md",
+      "size": 1607,
+      "passed": 4
+    },
+    {
+      "repo": "eli-bigman/tollgate",
+      "path": "packages/agent/CLAUDE.md",
+      "size": 13503,
+      "passed": 6
+    },
+    {
+      "repo": "bonjohen/second-brain",
+      "path": "docs/CLAUDE.md",
+      "size": 2640,
+      "passed": 2
+    },
+    {
+      "repo": "evgenyvinnik/llm-driven-system-design",
+      "path": "loom/CLAUDE.md",
+      "size": 4418,
+      "passed": 4
+    },
+    {
+      "repo": "hyperpolymath/reposystem",
+      "path": "stateful-artefacts/.claude/CLAUDE.md",
+      "size": 3572,
+      "passed": 4
+    },
+    {
+      "repo": "matusfaro/netget",
+      "path": "src/server/kafka/CLAUDE.md",
+      "size": 10852,
+      "passed": 4
+    },
+    {
+      "repo": "aicoder2009/dotclock",
+      "path": "flip-dot-display/CLAUDE.md",
+      "size": 6705,
+      "passed": 5
+    },
+    {
+      "repo": "FnSGit/obsidian-gitsync",
+      "path": "src/ui/CLAUDE.md",
+      "size": 3549,
+      "passed": 4
+    },
+    {
+      "repo": "alibaba/ROCK",
+      "path": "CLAUDE.md",
+      "size": 9216,
+      "passed": 3
+    },
+    {
+      "repo": "takumi0706/dotfiles",
+      "path": ".claude/CLAUDE.md",
+      "size": 1217,
+      "passed": 1
+    },
+    {
+      "repo": "hametuha/my-patriarchy",
+      "path": ".claude/CLAUDE.md",
+      "size": 1719,
+      "passed": 2
+    },
+    {
+      "repo": "Tigo-cmd/NISHA",
+      "path": "Backend/CLAUDE.md",
+      "size": 2406,
+      "passed": 1
+    },
+    {
+      "repo": "junyeong-ai/knotch",
+      "path": "crates/knotch-vcs/CLAUDE.md",
+      "size": 1466,
+      "passed": 4
+    },
+    {
+      "repo": "rimalamir/onboarding-architect",
+      "path": ".claude/CLAUDE.md",
+      "size": 652,
+      "passed": 1
+    },
+    {
+      "repo": "kunalbhagawati/astralcopilot-takehome",
+      "path": ".claude/CLAUDE.md",
+      "size": 269,
+      "passed": 1
+    },
+    {
+      "repo": "joerathert/efficials_app",
+      "path": ".claude/CLAUDE.md",
+      "size": 7824,
+      "passed": 5
+    },
+    {
+      "repo": "k-moffett/arbiter",
+      "path": ".claude/CLAUDE.md",
+      "size": 6656,
+      "passed": 4
+    },
+    {
+      "repo": "Cephla-Lab/Squid-Fluidics",
+      "path": "software/CLAUDE.md",
+      "size": 6791,
+      "passed": 3
+    },
+    {
+      "repo": "kenjinessdev/floodsense",
+      "path": "apps/web/CLAUDE.md",
+      "size": 8660,
+      "passed": 6
+    },
+    {
+      "repo": "bcsurf2822/deployment-example",
+      "path": "frontend/CLAUDE.md",
+      "size": 4303,
+      "passed": 3
+    },
+    {
+      "repo": "gsong/home-directory",
+      "path": "assistant/CLAUDE.md",
+      "size": 1004,
+      "passed": 1
+    },
+    {
+      "repo": "Thashar/Polski-Squad",
+      "path": "Kontroler/CLAUDE.md",
+      "size": 3370,
+      "passed": 3
+    },
+    {
+      "repo": "tasbehanawaz/Content-creator",
+      "path": "extension/CLAUDE.md",
+      "size": 1854,
+      "passed": 3
+    },
+    {
+      "repo": "XZorz/universal-claude",
+      "path": "claw_code/CLAUDE.md",
+      "size": 965,
+      "passed": 1
+    },
+    {
+      "repo": "voidfemme/memcode",
+      "path": "CLAUDE.md",
+      "size": 4954,
+      "passed": 2
+    },
+    {
+      "repo": "andrewlwn77/google-trends-mcp",
+      "path": "CLAUDE.md",
+      "size": 3778,
+      "passed": 2
+    },
+    {
+      "repo": "Mo481/tpReactBackend",
+      "path": "MnikoDamou/CLAUDE.md",
+      "size": 17893,
+      "passed": 3
+    },
+    {
+      "repo": "StillRunDeep/PumpStation",
+      "path": "src/layout/CLAUDE.md",
+      "size": 359,
+      "passed": 0
+    },
+    {
+      "repo": "Monsoft-Solutions/vernisAI-browser-extension",
+      "path": "apps/chrome-extension/CLAUDE.md",
+      "size": 1210,
+      "passed": 2
+    },
+    {
+      "repo": "manifoldlogic/crewchief",
+      "path": "packages/daemon-client/CLAUDE.md",
+      "size": 1148,
+      "passed": 2
+    },
+    {
+      "repo": "mallythearchitect/SCPS-Hackathon",
+      "path": "Kashimo-main/CLAUDE.md",
+      "size": 5649,
+      "passed": 2
+    },
+    {
+      "repo": "BADideas-fund/skills-hub-template",
+      "path": "pods/content/CLAUDE.md",
+      "size": 1179,
+      "passed": 3
+    },
+    {
+      "repo": "ebenfc/bird-photo-gallery",
+      "path": "src/contexts/CLAUDE.md",
+      "size": 1957,
+      "passed": 0
+    },
+    {
+      "repo": "grafana/alerting",
+      "path": "CLAUDE.md",
+      "size": 2997,
+      "passed": 4
+    },
+    {
+      "repo": "KrunalRelan/Runnatics.API",
+      "path": "Runnatics/src/CLAUDE.md",
+      "size": 10484,
+      "passed": 5
+    },
+    {
+      "repo": "meokemmer-jpg/kemmer-grid-infra",
+      "path": "claude-system/CLAUDE.md",
+      "size": 28195,
+      "passed": 5
+    },
+    {
+      "repo": "signalwire/signalwire-browser-sdk",
+      "path": "packages/main/CLAUDE.md",
+      "size": 3762,
+      "passed": 5
+    },
+    {
+      "repo": "nathan-standafer/agentic_ai_trip_planner",
+      "path": "crewai/manual_save_to_db/CLAUDE.md",
+      "size": 2774,
+      "passed": 2
+    },
+    {
+      "repo": "HelgeSverre/claude-pranks",
+      "path": "rubber-duck-confessional/CLAUDE.md",
+      "size": 393,
+      "passed": 1
+    },
+    {
+      "repo": "mintlify-atlas/docs-atlas-e2d5c386",
+      "path": "connecting-to-claude.mdx",
+      "size": 4717,
+      "passed": 5
+    },
+    {
+      "repo": "SkylarKitchen/experiments",
+      "path": "apps/spark-vault/CLAUDE.md",
+      "size": 4286,
+      "passed": 2
+    },
+    {
+      "repo": "Chronicle20/atlas",
+      "path": "services/atlas-ui/CLAUDE.md",
+      "size": 10250,
+      "passed": 6
+    },
+    {
+      "repo": "HSM-SANOSOFT/hsm-app-be",
+      "path": "packages/database/CLAUDE.md",
+      "size": 5413,
+      "passed": 4
+    },
+    {
+      "repo": "Code-with-Jok/222L",
+      "path": "apps/landing-page/CLAUDE.md",
+      "size": 1741,
+      "passed": 2
+    },
+    {
+      "repo": "senthilredhat/cluster-gitops",
+      "path": "clusters/cluster01/CLAUDE.md",
+      "size": 7669,
+      "passed": 5
+    },
+    {
+      "repo": "Axiaras/axiaras",
+      "path": "apps/client-portal/CLAUDE.md",
+      "size": 11067,
+      "passed": 6
+    },
+    {
+      "repo": "trippmorgan/system-monitor",
+      "path": "agents/system-tech/CLAUDE.md",
+      "size": 1244,
+      "passed": 3
+    },
+    {
+      "repo": "scoggins/python-cli-template",
+      "path": "CLAUDE.md",
+      "size": 4039,
+      "passed": 3
+    },
+    {
+      "repo": "zhengbi-yong/zhengbi-yong.github.io",
+      "path": "frontend/src/components/audio/CLAUDE.md",
+      "size": 3254,
+      "passed": 2
+    },
+    {
+      "repo": "gong4494/scraper",
+      "path": "CLAUDE.md",
+      "size": 2879,
+      "passed": 3
+    },
+    {
+      "repo": "mattetom/geoblink_website",
+      "path": "CLAUDE.md",
+      "size": 4368,
+      "passed": 5
+    },
+    {
+      "repo": "Jay-Hong/News_JSON",
+      "path": "CLAUDE.md",
+      "size": 6127,
+      "passed": 3
+    },
+    {
+      "repo": "danielnewman09/MSD-CPP",
+      "path": "CLAUDE.md",
+      "size": 13572,
+      "passed": 2
+    },
+    {
+      "repo": "sentimentalhoon/campstation-workspace",
+      "path": "campground/frontend/CLAUDE.md",
+      "size": 27797,
+      "passed": 9
+    },
+    {
+      "repo": "jmagar/pulse",
+      "path": "packages/migrations/CLAUDE.md",
+      "size": 684,
+      "passed": 2
+    },
+    {
+      "repo": "aaronwald/varsigns",
+      "path": "CLAUDE.md",
+      "size": 1763,
+      "passed": 1
+    },
+    {
+      "repo": "Docaari/GrindfyManager",
+      "path": "CLAUDE.md",
+      "size": 28485,
+      "passed": 6
+    },
+    {
+      "repo": "rprioli/SkywageV2",
+      "path": "CLAUDE.md",
+      "size": 5822,
+      "passed": 7
+    },
+    {
+      "repo": "skyp0714/icache_microbenchmark",
+      "path": "CLAUDE.md",
+      "size": 3151,
+      "passed": 3
+    },
+    {
+      "repo": "JulienIzz/ride-today",
+      "path": "CLAUDE.md",
+      "size": 3107,
+      "passed": 3
+    },
+    {
+      "repo": "rewbs/aerobea-timeline",
+      "path": "CLAUDE.md",
+      "size": 6730,
+      "passed": 4
+    },
+    {
+      "repo": "sun2admin/builder-project",
+      "path": "layer4-devcontainer/CLAUDE.md",
+      "size": 3943,
+      "passed": 3
+    },
+    {
+      "repo": "umlink/claude-code-init",
+      "path": "CLAUDE.md",
+      "size": 2623,
+      "passed": 2
+    },
+    {
+      "repo": "ngothanhtung/claude-code-basic-pages",
+      "path": "CLAUDE.md",
+      "size": 5007,
+      "passed": 4
+    },
+    {
+      "repo": "aikiw2021325/blazor-tailwind",
+      "path": "CLAUDE.md",
+      "size": 1574,
+      "passed": 1
+    },
+    {
+      "repo": "manifestdocs/manifest-pi",
+      "path": "CLAUDE.md",
+      "size": 2398,
+      "passed": 4
+    },
+    {
+      "repo": "VitezslavStudnicka/ApiDemo",
+      "path": "CLAUDE.md",
+      "size": 2056,
+      "passed": 2
+    },
+    {
+      "repo": "LoopKarma/spotify_story_teller",
+      "path": "CLAUDE.md",
+      "size": 1097,
+      "passed": 3
+    },
+    {
+      "repo": "Kapitar/yhack26",
+      "path": "CLAUDE.md",
+      "size": 26431,
+      "passed": 4
+    },
+    {
+      "repo": "light-136/GitCC",
+      "path": "CLAUDE.md",
+      "size": 2571,
+      "passed": 3
+    },
+    {
+      "repo": "zenaitutoring/cca",
+      "path": "CLAUDE.md",
+      "size": 1983,
+      "passed": 3
+    },
+    {
+      "repo": "lijenniferx/diff_in_diff_testing",
+      "path": "CLAUDE.md",
+      "size": 3984,
+      "passed": 5
+    },
+    {
+      "repo": "ruby7677/sheet-order-dashboard-main",
+      "path": "CLAUDE.md",
+      "size": 5057,
+      "passed": 1
+    },
+    {
+      "repo": "Integra-layer/integra-status",
+      "path": "CLAUDE.md",
+      "size": 12261,
+      "passed": 5
+    },
+    {
+      "repo": "hermit85/NewWorldDisorder",
+      "path": "CLAUDE.md",
+      "size": 1424,
+      "passed": 2
+    },
+    {
+      "repo": "DigitalManagerIM/nutrIA",
+      "path": "CLAUDE.md",
+      "size": 18342,
+      "passed": 6
+    },
+    {
+      "repo": "314lipczuk/mastrs",
+      "path": "CLAUDE.md",
+      "size": 16426,
+      "passed": 6
+    },
+    {
+      "repo": "rjhoffmann/hoff-cluster",
+      "path": "CLAUDE.md",
+      "size": 3211,
+      "passed": 1
+    },
+    {
+      "repo": "Lenoud/ats-hr-resume",
+      "path": "CLAUDE.md",
+      "size": 2875,
+      "passed": 2
+    },
+    {
+      "repo": "Tallylegal/claude-ticket-system",
+      "path": "CLAUDE.md",
+      "size": 16380,
+      "passed": 6
+    },
+    {
+      "repo": "ajcates/spaceshooter",
+      "path": "CLAUDE.md",
+      "size": 1813,
+      "passed": 2
+    }
+  ],
+  "methodology": "keyword-signal compliance check against 12-rule pack. See https://github.com/sisyphusse1-ops/claude-code-pro-pack for the ruleset. Scan date 2026-05-10."
+}
